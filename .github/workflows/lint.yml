@@ -46,7 +46,10 @@ jobs:
           languages: javascript
       - uses: github/codeql-action/analyze@v4.39.5
 
+  # The Quchess fork has its own Pages workflow; upstream lockfile verification
+  # only applies to the canonical Lila repository.
   lockfile:
+    if: github.repository == 'lichess-org/lila'
     name: Verify actions lockfile
     runs-on: ubuntu-latest
     timeout-minutes: 5
