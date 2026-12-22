@@ -12,11 +12,13 @@
 
 This repository is a fork of [Lila](https://github.com/lichess-org/lila), the open-source chess server behind Lichess. Quchess is a work in progress; the upstream application architecture and build process are retained.
 
-The initial Quchess brand assets are in `public/quchess-logo.svg` and the theme foundation is in `public/quchess-theme.css`. The stylesheet is a starting point for integration into the frontend build, not a claim that every screen has already been restyled.
+A static landing-page concept is available at `public/quchess-preview.html`. It demonstrates the Quchess visual direction and links to the existing Lila application. It is not a replacement for the live game frontend and does not itself implement chess rules or matchmaking.
+
+The initial Quchess brand assets are in `public/quchess-logo.svg` and `public/quchess-theme.css`. The stylesheet is a starting point for integration into the frontend build, not a claim that every screen has already been restyled.
 
 ## Development
 
-Follow the upstream [Lila development guide](https://github.com/lichess-org/lila/blob/master/CONTRIBUTING.md) and repository setup instructions. The UI is built from the TypeScript and SCSS packages under `ui/`.
+Follow the upstream [Lila development guide](https://github.com/lichess-org/lila/blob/master/CONTRIBUTING.md) and repository setup instructions. The UI is built from the TypeScript and SCSS packages in the upstream project.
 
 ## License and attribution
 
