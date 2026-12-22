@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: write
   contents: write
 
 jobs:
@@ -36,3 +37,5 @@ jobs:
           else
             echo "Actions lockfile is already up to date."
           fi
+          gh workflow run lint.yml --ref green-theme
+          gh workflow run pages.yml --ref green-theme
