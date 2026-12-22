@@ -1,4 +1,5 @@
 name: Deploy Quchess preview to GitHub Pages
+# Quchess static preview deployment workflow.
 
 on:
   push:
