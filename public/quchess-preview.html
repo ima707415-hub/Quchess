@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a16">
+<title>Quchess — шахматы в изумрудном стиле</title>
+<style>
+:root{color-scheme:dark;--bg:#101a16;--panel:#182720;--panel2:#20372a;--green:#3f8059;--mint:#a9e8bd;--gold:#c6a96b;--text:#e1eee4;--muted:#9eb4a3}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#244735 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{height:72px;border-bottom:1px solid #294536;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,20px);background:#101a16d9}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:23px;letter-spacing:.3px}.brand img{width:42px;height:42px}
+nav{display:flex;gap:24px;color:var(--muted);font-size:14px}nav a,.muted-link{color:inherit;text-decoration:none}
+main{max-width:1120px;margin:58px auto;padding:0 22px;display:grid;grid-template-columns:1fr 390px;gap:55px;align-items:center}
+.eyebrow{color:var(--mint);text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700}
+h1{font-size:clamp(42px,6vw,68px);line-height:1.04;letter-spacing:-2px;margin:16px 0}h1 span{color:var(--mint)}
+.lead{color:var(--muted);font-size:18px;max-width:530px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:750}.primary{background:var(--green);color:white;box-shadow:0 8px 26px #0005}.secondary{border:1px solid #476653;color:var(--text)}
+.note{margin-top:22px;color:#829b89;font-size:12px}
+.card{background:linear-gradient(145deg,#20372a,#15231b);border:1px solid #355541;border-radius:18px;padding:20px;box-shadow:0 24px 70px #0007}
+.card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px;font-size:13px;color:var(--muted)}
+.board{display:grid;grid-template-columns:repeat(8,1fr);aspect-ratio:1;border:5px solid #294735;border-radius:5px;overflow:hidden}
+.sq{display:flex;align-items:center;justify-content:center;font-family:"Segoe UI Symbol",serif;font-size:clamp(22px,4vw,39px);line-height:1}
+.sq.l{background:#d7e5d9;color:#20372a;text-shadow:0 1px 1px #fff8}.sq.d{background:#588269;color:#102017;text-shadow:0 1px 1px #ffffff66}
+.players{display:flex;justify-content:space-between;margin-top:14px;color:var(--muted);font-size:13px}.status{color:var(--mint)}
+footer{max-width:1120px;margin:30px auto 0;padding:24px 22px 40px;color:#829b89;font-size:12px;border-top:1px solid #294536}
+@media(max-width:800px){main{grid-template-columns:1fr;gap:35px;margin:38px auto}.card{max-width:440px;width:100%;margin:auto}nav{gap:12px}}
+</style>
+</head>
+<body>
+<header><a class="brand muted-link" href="/"><img src="/logo/lichess.svg" alt=""><span>Quchess</span></a><nav><a href="/">Играть</a><a href="/learn">Обучение</a><a href="/about">О проекте</a></nav></header>
+<main>
+<section><div class="eyebrow">Новая шахматная площадка</div><h1>Твоя игра.<br><span>Твои правила.</span></h1><p class="lead">Quchess — шахматы в глубоком изумрудном оформлении. Чистая доска, спокойный интерфейс и всё внимание на партию.</p><div class="actions"><a class="btn primary" href="/">Открыть шахматы</a><a class="btn secondary" href="https://github.com/ima707415-hub/Quchess">Исходный код</a></div><p class="note">Концепт главной страницы. Игровая платформа использует движок Lila; этот экран сам по себе не запускает партию.</p></section>
+<section class="card" aria-label="Пример шахматной доски"><div class="card-head"><span>ПРИМЕР ДОСКИ</span><span class="status">● QUCHESS</span></div><div class="board" id="board"></div><div class="players"><span>♚ Чёрные</span><span>Белые ♔</span></div></section>
+</main>
+<footer>© Quchess · Проект на основе открытого исходного кода Lila (AGPL-3.0-or-later).</footer>
+<script>
+const rows=["♜♞♝♛♚♝♞♜","♟♟♟♟♟♟♟♟","","","","","♙♙♙♙♙♙♙♙","♖♘♗♕♔♗♘♖"];
+const board=document.getElementById("board");
+rows.forEach((row,r)=>Array.from({length:8},(_,c)=>{const s=document.createElement("div");s.className="sq "+((r+c)%2?"d":"l");s.textContent=row[c]||"";board.appendChild(s)}));
+</script>
+</body></html>
