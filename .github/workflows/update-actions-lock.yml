@@ -10,20 +10,25 @@ on:
 
 permissions:
   actions: write
-  contents: write
-  workflows: write
+  contents: read
 
 jobs:
   update-lockfile:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Check out repository with a workflow-capable token
         uses: actions/checkout@v7.0.1
+        with:
+          token: ${{ secrets.ACTIONS_LOCK_TOKEN }}
 
       - name: Generate the lockfile with the official tool
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.ACTIONS_LOCK_TOKEN }}
         run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Add a repository secret named ACTIONS_LOCK_TOKEN with permission to update workflow files."
+            exit 1
+          fi
           gh extension install github/gh-actions-lock
           gh actions-lock
 
