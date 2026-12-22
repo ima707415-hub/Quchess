@@ -1,0 +1,32 @@
+/* Quchess Emerald theme foundation. Import after the existing Lila styles. */
+:root {
+  color-scheme: dark;
+  --c-bg: #101a16;
+  --c-bg-page: #101a16;
+  --c-bg-high: #182720;
+  --c-bg-low: #0b130f;
+  --c-bg-popup: #1b2b22;
+  --c-border: #294536;
+  --c-font: #d7e5d9;
+  --c-font-dim: #9eb4a3;
+  --c-primary: #3f8059;
+  --c-primary-dim: #244735;
+  --c-accent: #c6a96b;
+  --quchess-emerald: #10a66a;
+}
+html, body { background: var(--c-bg); color: var(--c-font); }
+body { accent-color: var(--quchess-emerald); }
+a { color: #80d5a0; }
+a:hover { color: #b0f0c5; }
+button, .button, .btn {
+  border-radius: 7px;
+}
+.btn-primary, button.primary {
+  background: var(--c-primary);
+  border-color: #4b9568;
+  color: #f3fff5;
+}
+.btn-primary:hover, button.primary:hover {
+  background: #326b49;
+}
+.site-title, .page-title { color: var(--c-font); }
