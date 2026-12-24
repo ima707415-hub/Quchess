@@ -34,7 +34,7 @@
           <a class="btn primary" href="#play">Выбрать игру</a>
           <a class="btn" href="https://lichess.org/signup?referrer=Quchess">Создать аккаунт</a>
         </div>
-        <p class="note">Игровые режимы пока используют внешнюю инфраструктуру Lichess. Собственный сервер Quchess ещё разрабатывается.</p>
+        <p class="note">Гостевая игра и бот запускаются в Quchess. Онлайн-игра с другими людьми и собственные аккаунты ещё разрабатываются.</p>
       </div>
       <div class="boardbox" aria-label="Декоративная шахматная доска">
         <div class="board" id="board"></div>
@@ -49,17 +49,17 @@
           <h2>♟ Играть как гость</h2>
           <p>Начни партию прямо на Quchess без регистрации. Партия работает в браузере.</p>
           <a class="btn primary" href="./game.html">Играть без регистрации</a>
-          <p class="mode-note">Временный переход на внешний игровой сервис, не собственная гостевая система Quchess.</p>
+          <p class="mode-note">Гостевая партия запускается прямо в Quchess, без регистрации.</p>
         </article>
         <article class="mode">
           <h2>♞ Играть с ботом</h2>
           <p>Выбери желаемую сложность и играй против встроенного компьютерного соперника.</p>
           <div class="levels">
-            <a class="level" href="./game.html">Новичок</a>
-            <a class="level" href="https://lichess.org/play/computer">Лёгкий</a>
-            <a class="level" href="https://lichess.org/play/computer">Средний</a>
-            <a class="level" href="https://lichess.org/play/computer">Сложный</a>
-            <a class="level" href="https://lichess.org/play/computer">Эксперт</a>
+            <a class="level" href="./game.html?level=0">Новичок</a>
+            <a class="level" href="./game.html?level=1">Лёгкий</a>
+            <a class="level" href="./game.html?level=2">Средний</a>
+            <a class="level" href="./game.html?level=3">Сложный</a>
+            <a class="level" href="./game.html?level=4">Эксперт</a>
           </div>
           <p class="mode-note">Выбор уровня сложности доступен на странице партии Quchess.</p>
         </article>
