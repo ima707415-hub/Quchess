@@ -11,14 +11,15 @@
   <style>
     :root{color-scheme:dark;--bg:#101a16;--panel:#182720;--panel2:#20372a;--green:#3f8059;--mint:#d7e5d9;--gold:#c6a96b}
     *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#2b503b 0,transparent 55%),var(--bg);color:var(--mint);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
-    a{color:inherit}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}.brand{display:flex;gap:12px;align-items:center;text-decoration:none;font-weight:800;letter-spacing:.08em}.brand img{width:38px;height:38px}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;color:#b8cbbd}.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;padding:12px 19px;border-radius:10px;text-decoration:none;font-weight:700;border:1px solid #ffffff24;background:var(--panel);transition:.15s}.btn.primary{background:var(--green);border-color:var(--green);color:white}.btn:hover{filter:brightness(1.13);transform:translateY(-1px)}.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:54px;align-items:center;padding:76px 0 64px}.eyebrow{color:var(--gold);font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.04;letter-spacing:-.045em;margin:14px 0 18px}.hero h1 span{color:#8fbd9b}.lead{color:#b8cbbd;font-size:18px;max-width:510px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.note{font-size:12px;color:#8da596;margin-top:14px}.boardbox{width:100%;max-width:520px;justify-self:center;background:linear-gradient(145deg,#244735,#182720);border:1px solid #ffffff20;border-radius:22px;padding:clamp(12px,2.5vw,20px);box-shadow:0 24px 80px #0007}.board{display:grid;width:100%;max-width:460px;margin:0 auto;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr));aspect-ratio:1/1;border-radius:8px;overflow:hidden;isolation:isolate}.sq{min-width:0;min-height:0;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-family:Georgia,'Times New Roman',serif;font-size:clamp(18px,7.5cqi,42px);line-height:1;font-weight:400;user-select:none}.boardbox{container-type:inline-size}.sq.light{background:#d7e5d9;color:#20372a}.sq.dark{background:#568366;color:#f1f5ee}.boardcaption{display:flex;justify-content:space-between;gap:8px;max-width:460px;margin:14px auto 0;color:#c1d5c6;font-size:12px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:12px 0 70px}.feature{background:#182720;border:1px solid #ffffff14;border-radius:14px;padding:20px}.feature b{display:block;margin-bottom:6px}.feature p{margin:0;color:#a9bdb0;font-size:14px}.footer{border-top:1px solid #ffffff18;padding:22px 0;color:#82978a;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    @media(max-width:760px){.hero{grid-template-columns:1fr;gap:30px;padding:54px 0}.features{grid-template-columns:1fr}.navlinks a:not(.btn){display:none}.hero h1{font-size:46px}}
+    a{color:inherit}.wrap{width:min(1080px,calc(100% - 36px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}.brand{display:flex;gap:12px;align-items:center;text-decoration:none;font-weight:800;letter-spacing:.08em}.brand img{width:38px;height:38px}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;color:#b8cbbd}.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;padding:12px 19px;border-radius:10px;text-decoration:none;font-weight:700;border:1px solid #ffffff24;background:var(--panel);transition:.15s}.btn.primary{background:var(--green);border-color:var(--green);color:white}.btn:hover{filter:brightness(1.13);transform:translateY(-1px)}.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:54px;align-items:center;padding:76px 0 64px}.eyebrow{color:var(--gold);font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.04;letter-spacing:-.045em;margin:14px 0 18px}.hero h1 span{color:#8fbd9b}.lead{color:#b8cbbd;font-size:18px;max-width:510px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.note{font-size:12px;color:#8da596;margin-top:14px}.boardbox{width:100%;max-width:520px;justify-self:center;background:linear-gradient(145deg,#244735,#182720);border:1px solid #ffffff20;border-radius:22px;padding:clamp(12px,2.5vw,20px);box-shadow:0 24px 80px #0007}.board{display:grid;width:100%;max-width:460px;margin:0 auto;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(8,minmax(0,1fr));aspect-ratio:1/1;border-radius:8px;overflow:hidden;isolation:isolate}.sq{min-width:0;min-height:0;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-family:Georgia,'Times New Roman',serif;font-size:clamp(18px,7.5cqi,42px);line-height:1;font-weight:400;user-select:none}.boardbox{container-type:inline-size}.sq.light{background:#d7e5d9;color:#20372a}.sq.dark{background:#568366;color:#f1f5ee}.boardcaption{display:flex;justify-content:space-between;gap:8px;max-width:460px;margin:14px auto 0;color:#c1d5c6;font-size:12px}.playmodes{padding:10px 0 54px}.section-title{font-size:clamp(25px,4vw,34px);margin:0 0 8px}.section-lead{color:#a9bdb0;margin:0 0 20px}.mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.mode{background:#182720;border:1px solid #ffffff20;border-radius:16px;padding:22px}.mode h2{font-size:20px;margin:0 0 8px}.mode p{color:#a9bdb0;margin:0 0 16px;font-size:14px}.levels{display:flex;flex-wrap:wrap;gap:8px}.level{display:inline-flex;padding:9px 12px;border:1px solid #456b52;border-radius:9px;text-decoration:none;color:#d7e5d9;font-size:13px;font-weight:700}.level:hover{background:#244735}.mode-note{font-size:12px;color:#8da596;margin:12px 0 0}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:12px 0 70px}.feature{background:#182720;border:1px solid #ffffff14;border-radius:14px;padding:20px}.feature b{display:block;margin-bottom:6px}.feature p{margin:0;color:#a9bdb0;font-size:14px}.footer{border-top:1px solid #ffffff18;padding:22px 0;color:#82978a;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;gap:30px;padding:54px 0}.features{grid-template-columns:1fr}.mode-grid{grid-template-columns:1fr}.navlinks a:not(.btn){display:none}.hero h1{font-size:46px}}
   </style>
 </head>
 <body>
   <header class="wrap nav">
     <a class="brand" href="./"><img src="./logo/lichess.svg" alt=""><span>QUCHESS</span></a>
     <nav class="navlinks" aria-label="Основная навигация">
+      <a href="#play">Играть</a>
       <a href="#about">О проекте</a>
       <a class="btn" href="https://lichess.org/login?referrer=Quchess">Войти</a>
     </nav>
@@ -28,16 +29,40 @@
       <div>
         <div class="eyebrow">Изумрудный ферзь</div>
         <h1>Твоя игра.<br><span>Твой ход.</span></h1>
-        <p class="lead">Quchess — шахматный проект с собственным изумрудным стилем. Начни с аккаунта Lichess, а интерфейс Quchess будет развиваться отдельно.</p>
+        <p class="lead">Quchess — шахматы в изумрудном стиле. Можно начать без регистрации или выбрать игру против компьютерного соперника.</p>
         <div class="actions">
-          <a class="btn primary" href="https://lichess.org/signup?referrer=Quchess">Создать аккаунт</a>
-          <a class="btn" href="https://lichess.org/login?referrer=Quchess">У меня уже есть аккаунт</a>
+          <a class="btn primary" href="#play">Выбрать игру</a>
+          <a class="btn" href="https://lichess.org/signup?referrer=Quchess">Создать аккаунт</a>
         </div>
-        <p class="note">Регистрация и вход сейчас выполняются на Lichess. Собственная авторизация Quchess через OAuth ещё подключается.</p>
+        <p class="note">Игровые режимы пока используют внешнюю инфраструктуру Lichess. Собственный сервер Quchess ещё разрабатывается.</p>
       </div>
       <div class="boardbox" aria-label="Декоративная шахматная доска">
         <div class="board" id="board"></div>
         <div class="boardcaption"><span>QUCHESS · PREVIEW</span><span>♛ Emerald edition</span></div>
+      </div>
+    </section>
+    <section class="playmodes" id="play">
+      <h2 class="section-title">Выбери режим игры</h2>
+      <p class="section-lead">Гостевой вход и игра против компьютера снова вынесены на главную.</p>
+      <div class="mode-grid">
+        <article class="mode">
+          <h2>♟ Играть как гость</h2>
+          <p>Начни партию без создания аккаунта. Сейчас гостевая игра открывается через Lichess.</p>
+          <a class="btn primary" href="https://lichess.org/">Играть без регистрации</a>
+          <p class="mode-note">Временный переход на внешний игровой сервис, не собственная гостевая система Quchess.</p>
+        </article>
+        <article class="mode">
+          <h2>♞ Играть с ботом</h2>
+          <p>Выбери желаемую сложность. На странице игры Lichess можно выбрать уровень компьютера.</p>
+          <div class="levels">
+            <a class="level" href="https://lichess.org/play/computer">Новичок</a>
+            <a class="level" href="https://lichess.org/play/computer">Лёгкий</a>
+            <a class="level" href="https://lichess.org/play/computer">Средний</a>
+            <a class="level" href="https://lichess.org/play/computer">Сложный</a>
+            <a class="level" href="https://lichess.org/play/computer">Эксперт</a>
+          </div>
+          <p class="mode-note">Кнопки пока открывают выбор компьютера на Lichess; выбор уровня выполняется там.</p>
+        </article>
       </div>
     </section>
     <section class="features" id="about">
